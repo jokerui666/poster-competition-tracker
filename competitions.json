@@ -11,19 +11,8 @@
     "url": "https://www.posterterritory.com/chicago-latino-film-festival"
   },
   {
-    "title": "28th Chaumont Student Contest",
-    "titleZh": "第28屆肖蒙學生大賽",
-    "deadline": "2027-03-09",
-    "resultDate": "",
-    "participating": false,
-    "result": "pending",
-    "officialUrl": "",
-    "sourceUrl": "https://www.posterterritory.com/28th-chaumont-student-contest",
-    "url": "https://www.posterterritory.com/28th-chaumont-student-contest"
-  },
-  {
     "title": "USIPB 2027 United States International Poster Biennial",
-    "titleZh": "USIPB 2027美國國際海報雙年展",
+    "titleZh": "USIPB 2027 美國國際海報雙年展",
     "deadline": "2027-02-28",
     "resultDate": "",
     "participating": false,
@@ -45,7 +34,7 @@
   },
   {
     "title": "Habitat and Sustainability Poster Call",
-    "titleZh": "棲息地和可持續發展海報召喚",
+    "titleZh": "棲地與永續發展海報徵集",
     "deadline": "2027-01-20",
     "resultDate": "",
     "participating": false,
@@ -56,7 +45,7 @@
   },
   {
     "title": "The Super South Poster Design Competition",
-    "titleZh": "超南海報設計比賽",
+    "titleZh": "超級南方海報設計競賽",
     "deadline": "2027-01-15",
     "resultDate": "",
     "participating": false,
@@ -66,8 +55,19 @@
     "url": "https://www.posterterritory.com/14977-2"
   },
   {
+    "title": "32th International Biennial of Graphic Design of Chaumont",
+    "titleZh": "第 32 屆肖蒙國際平面設計雙年展",
+    "deadline": "2027-01-08",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/28th-chaumont-student-contest",
+    "url": "https://www.posterterritory.com/28th-chaumont-student-contest"
+  },
+  {
     "title": "POSTER CONTEST ANIMAYO 2027",
-    "titleZh": "海報比賽ANIMAYO 2027",
+    "titleZh": "2027 年 ANIMAYO 海報設計比賽",
     "deadline": "2026-12-31",
     "resultDate": "",
     "participating": false,
@@ -78,7 +78,7 @@
   },
   {
     "title": "2026 Lancang-Mekong Cooperation International Art and Design Competition / 7th edition",
-    "titleZh": "2026瀾滄江-湄公河合作國際藝術設計大賽/第七屆",
+    "titleZh": "2026 年瀾滄江-湄公河合作國際藝術與設計大賽／第 7 屆",
     "deadline": "2026-11-30",
     "resultDate": "",
     "participating": false,
@@ -89,7 +89,7 @@
   },
   {
     "title": "Plaktivat #19",
-    "titleZh": "Plaktivat # 19",
+    "titleZh": "Plaktivat #19",
     "deadline": "2026-11-27",
     "resultDate": "",
     "participating": false,
@@ -100,7 +100,7 @@
   },
   {
     "title": "7th Bolu International Poster Design Competition",
-    "titleZh": "第七屆Bolu國際海報設計比賽",
+    "titleZh": "第 7 屆博盧國際海報設計競賽",
     "deadline": "2026-11-01",
     "resultDate": "",
     "participating": false,
@@ -111,8 +111,8 @@
   },
   {
     "title": "10 Degrees Cooler 2.0",
-    "titleZh": "10度冷卻器2.0",
-    "deadline": "2026-10-28",
+    "titleZh": "10 Degrees Cooler 2.0（降溫 10 度 2.0 版）",
+    "deadline": "2026-11-01",
     "resultDate": "",
     "participating": false,
     "result": "pending",
@@ -122,7 +122,7 @@
   },
   {
     "title": "October Edition! Babak Safari: A Poster Recipe for Making Rare Diseases* Visible.",
-    "titleZh": "十月版！ Babak Safari ：使罕見疾病*可見的海報配方。",
+    "titleZh": "10 月號！Babak Safari：讓罕見疾病*被看見的海報製作方法。",
     "deadline": "2026-10-21*",
     "resultDate": "",
     "participating": false,
@@ -133,7 +133,7 @@
   },
   {
     "title": "Posko Visual 2026",
-    "titleZh": "Posko Visual 2026",
+    "titleZh": "2026 年 Posko 視覺設計",
     "deadline": "2026-10-08",
     "resultDate": "",
     "participating": false,
@@ -144,7 +144,7 @@
   },
   {
     "title": "Bucharest Graphic Days 2026",
-    "titleZh": "2026年布加勒斯特形象日",
+    "titleZh": "2026 年布加勒斯特平面設計節",
     "deadline": "2026-10-05",
     "resultDate": "",
     "participating": false,
@@ -155,7 +155,7 @@
   },
   {
     "title": "ReImagine Poster Exhibition",
-    "titleZh": "ReImagine海報展",
+    "titleZh": "「重塑想像」海報展",
     "deadline": "2026-10-02*",
     "resultDate": "",
     "participating": false,
@@ -166,7 +166,7 @@
   },
   {
     "title": "Súper Gráficas. Súper Letras",
-    "titleZh": "Súper Gráficas. Súper Letras",
+    "titleZh": "超棒的圖形。超棒的字體",
     "deadline": "2026-09-30",
     "resultDate": "",
     "participating": false,
@@ -177,7 +177,7 @@
   },
   {
     "title": "Hehu International Poster Exhibition",
-    "titleZh": "和湖國際海報展",
+    "titleZh": "合和國際海報展",
     "deadline": "2026-09-23",
     "resultDate": "",
     "participating": false,
@@ -188,7 +188,7 @@
   },
   {
     "title": "Communication Arts 2027 Typography Competition",
-    "titleZh": "傳播藝術2027排版比賽",
+    "titleZh": "2027 年傳播藝術字體設計競賽",
     "deadline": "2026-09-18",
     "resultDate": "",
     "participating": false,
@@ -210,7 +210,7 @@
   },
   {
     "title": "Luga Poster Biennale. II edition",
-    "titleZh": "LUGA海報雙年展。第二版",
+    "titleZh": "盧加海報雙年展。第二屆",
     "deadline": "2026-09-15",
     "resultDate": "",
     "participating": false,
@@ -221,7 +221,7 @@
   },
   {
     "title": "ARTIST VOTE OPEN CALL",
-    "titleZh": "藝術家投票公開招募",
+    "titleZh": "藝術家投票公開徵選",
     "deadline": "2026-09-15",
     "resultDate": "",
     "participating": false,
@@ -232,7 +232,7 @@
   },
   {
     "title": "200 Posters for Carlo Collodi",
-    "titleZh": "Carlo Collodi的200張海報",
+    "titleZh": "200 張致敬卡洛·科洛迪的海報",
     "deadline": "2026-09-10",
     "resultDate": "",
     "participating": false,
@@ -243,7 +243,7 @@
   },
   {
     "title": "SEWUNARA. 2026 Semarang International Art & Design Festival",
-    "titleZh": "SEWUNARA. 2026三寶壟國際藝術設計節",
+    "titleZh": "SEWUNARA。2026 年三寶隴國際藝術與設計節",
     "deadline": "2026-09-01",
     "resultDate": "",
     "participating": false,
@@ -254,7 +254,7 @@
   },
   {
     "title": "The Hiiibrand International Brand & Communication Design Awards",
-    "titleZh": "Hiiibrand國際品牌與傳播設計大獎",
+    "titleZh": "Hiiibrand 國際品牌與傳播設計獎",
     "deadline": "2026-08-31",
     "resultDate": "",
     "participating": false,
@@ -265,7 +265,7 @@
   },
   {
     "title": "RUWAKA International Poster Exhibition in Cirebon, Indonesia",
-    "titleZh": "印尼齊雷邦RUWAKA國際海報展",
+    "titleZh": "印尼西冷 RUWAKA 國際海報展",
     "deadline": "2026-08-28",
     "resultDate": "",
     "participating": false,
@@ -276,7 +276,7 @@
   },
   {
     "title": "Posters4Peace. Open call",
-    "titleZh": "Posters4Peace. Open call",
+    "titleZh": "Posters4Peace。公開徵集",
     "deadline": "2026-08-13*",
     "resultDate": "",
     "participating": false,
@@ -287,7 +287,7 @@
   },
   {
     "title": "“BULLSEYE” International Jurized Traditional Turkish Archery Art Exhibition",
-    "titleZh": "「靶眼」國際法學傳統土耳其射箭藝術展",
+    "titleZh": "「BULLSEYE」國際評審傳統土耳其射箭藝術展",
     "deadline": "2026-08-10",
     "resultDate": "",
     "participating": false,
@@ -298,7 +298,7 @@
   },
   {
     "title": "WE WANT JAZZ: MILES 100 – open call",
-    "titleZh": "WE WANT JAZZ ： 100英裏–公開通話",
+    "titleZh": "《我們想要爵士樂：邁爾斯 100 週年》– 公開徵選",
     "deadline": "2026-08-10",
     "resultDate": "",
     "participating": false,
@@ -309,7 +309,7 @@
   },
   {
     "title": "“Still Human” Open Call",
-    "titleZh": "「仍然是人類」公開通話",
+    "titleZh": "「仍是人類」公開徵件",
     "deadline": "2026-07-31",
     "resultDate": "",
     "participating": false,
@@ -320,7 +320,7 @@
   },
   {
     "title": "Poster for___. International Poster Competition – 5th Edition",
-    "titleZh": "___.第五屆國際海報比賽海報",
+    "titleZh": "__海報。國際海報競賽 – 第 5 屆",
     "deadline": "2026-07-31",
     "resultDate": "",
     "participating": false,
@@ -331,7 +331,7 @@
   },
   {
     "title": "International Poster Festival PLAKATFEST Mikołów 2026",
-    "titleZh": "2026年Mikołów PLAKATFEST國際海報節",
+    "titleZh": "2026 年米科烏夫國際海報節 (PLAKATFEST Mikołów)",
     "deadline": "2026-07-23*",
     "resultDate": "",
     "participating": false,
@@ -353,7 +353,7 @@
   },
   {
     "title": "22nd “Jazz in the Ruins”",
-    "titleZh": "第22名《廢墟中的爵士樂》",
+    "titleZh": "第 22 屆「廢墟爵士樂」",
     "deadline": "2026-07-17",
     "resultDate": "",
     "participating": false,
@@ -364,7 +364,7 @@
   },
   {
     "title": "Things That Almost Happened",
-    "titleZh": "幾乎發生的事情",
+    "titleZh": "差點發生的事情",
     "deadline": "2026-07-01",
     "resultDate": "",
     "participating": false,
@@ -375,7 +375,7 @@
   },
   {
     "title": "Poster Stellars – 6th Intercontinental Poster Competition",
-    "titleZh": "海報恆星–第六屆洲際海報比賽",
+    "titleZh": "海報之星 – 第 6 屆洲際海報競賽",
     "deadline": "2026-07-01",
     "resultDate": "",
     "participating": false,
@@ -386,7 +386,7 @@
   },
   {
     "title": "Golden Pin Design Award 2026",
-    "titleZh": "2026年金點設計獎",
+    "titleZh": "2026 年金點設計獎",
     "deadline": "2026-06-15",
     "resultDate": "",
     "participating": false,
@@ -397,7 +397,7 @@
   },
   {
     "title": "International Biennale of Theatre Poster",
-    "titleZh": "國際戲劇雙年展海報",
+    "titleZh": "國際劇場海報雙年展",
     "deadline": "2026-06-08",
     "resultDate": "",
     "participating": false,
@@ -408,7 +408,7 @@
   },
   {
     "title": "Data: Forma 2026, poster call",
-    "titleZh": "資料： Forma 2026 ，海報通話",
+    "titleZh": "資料：Forma 2026，海報徵集",
     "deadline": "2026-06-02",
     "resultDate": "",
     "participating": false,
@@ -430,7 +430,7 @@
   },
   {
     "title": "FREEDOM. RESPONSIBILITY. ACTION.",
-    "titleZh": "自由、責任、行動。",
+    "titleZh": "自由。責任。行動。",
     "deadline": "2026-05-30*",
     "resultDate": "",
     "participating": false,
@@ -441,7 +441,7 @@
   },
   {
     "title": "The 2nd International Poster Competition “Icons of Freedom. TRUTH” – Iłża 2026",
-    "titleZh": "第二屆國際海報比賽「Icons of Freedom.真相”– Iłża 2026",
+    "titleZh": "第二屆國際海報競賽「自由的象徵。真理」– 2026 年伊扎",
     "deadline": "2026-05-24",
     "resultDate": "",
     "participating": false,
@@ -452,7 +452,7 @@
   },
   {
     "title": "International Open Call: Poster Artists Worldwide",
-    "titleZh": "國際公開招募：全球海報藝術家",
+    "titleZh": "國際徵件：全球海報藝術家",
     "deadline": "2026-05-24",
     "resultDate": "",
     "participating": false,
@@ -463,7 +463,7 @@
   },
   {
     "title": "“Punishing Robots” Poster Call",
-    "titleZh": "「懲罰機器人」海報召喚",
+    "titleZh": "「懲罰機器人」海報徵集",
     "deadline": "2026-05-18",
     "resultDate": "",
     "participating": false,
@@ -474,7 +474,7 @@
   },
   {
     "title": "YAREN THE STORK & UNCLE ADEM",
-    "titleZh": "YAREN THE STORK & UNCLE ADEM",
+    "titleZh": "鸛鳥亞倫與阿德姆叔叔",
     "deadline": "2026-05-08",
     "resultDate": "",
     "participating": false,
@@ -485,7 +485,7 @@
   },
   {
     "title": "JAGDA International Student Poster Award",
-    "titleZh": "JAGDA國際學生海報獎",
+    "titleZh": "JAGDA 國際學生海報獎",
     "deadline": "2026-05-08",
     "resultDate": "",
     "participating": false,
@@ -518,7 +518,7 @@
   },
   {
     "title": "“Youth” International Poster Design Exhibition (Online)",
-    "titleZh": "「青少年」國際海報設計展（線上）",
+    "titleZh": "「青年」國際海報設計展（線上）",
     "deadline": "2026-04-30",
     "resultDate": "",
     "participating": false,
@@ -551,7 +551,7 @@
   },
   {
     "title": "7th Internatioonal Student Poster Conftontations",
-    "titleZh": "第七屆Internatioonal學生海報聯誼會",
+    "titleZh": "第 7 屆國際學生海報競賽",
     "deadline": "2026-04-26",
     "resultDate": "",
     "participating": false,
@@ -562,7 +562,7 @@
   },
   {
     "title": "“CYCLE” INTERNATIONAL ONLINE GROUP EXHIBITION",
-    "titleZh": "「CYCLE」國際線上羣展",
+    "titleZh": "「循環」國際線上聯展",
     "deadline": "2026-04-20",
     "resultDate": "",
     "participating": false,
@@ -573,7 +573,7 @@
   },
   {
     "title": "WHAT UNITES US 7 Open Call",
-    "titleZh": "將US 7 Open Call聯合起來的原因",
+    "titleZh": "「讓我們團結在一起」第 7 屆公開徵件",
     "deadline": "2026-04-20",
     "resultDate": "",
     "participating": false,
@@ -661,7 +661,7 @@
   },
   {
     "title": "International Bandırma Bird Paradise Poster Festival 2026",
-    "titleZh": "2026年國際Bandırma鳥類天堂海報節",
+    "titleZh": "2026 年國際班迪爾馬鳥類天堂海報節",
     "deadline": "2026-03-22",
     "resultDate": "",
     "participating": false,
@@ -683,7 +683,7 @@
   },
   {
     "title": "Haapsalu Graphic Design Festival 2026",
-    "titleZh": "2026年哈普薩盧平面設計節",
+    "titleZh": "2026 年哈普薩盧平面設計節",
     "deadline": "2026-03-19",
     "resultDate": "",
     "participating": false,
@@ -694,7 +694,7 @@
   },
   {
     "title": "Circle / Kolo Poster Call",
-    "titleZh": "Circle/Kolo海報通話",
+    "titleZh": "Circle / Kolo 海報徵集",
     "deadline": "2026-03-18",
     "resultDate": "",
     "participating": false,
@@ -793,7 +793,7 @@
   },
   {
     "title": "Peru Biennial 2026",
-    "titleZh": "2026年祕魯雙年展",
+    "titleZh": "2026 年秘魯雙年展",
     "deadline": "2016-08-31",
     "resultDate": "",
     "participating": false,
