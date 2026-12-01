@@ -11,6 +11,17 @@
     "url": "https://www.posterterritory.com/chicago-latino-film-festival"
   },
   {
+    "title": "INTERNATIONAL POSTER CALL. BICeBé 2027",
+    "titleZh": "國際海報徵集。BICeBé 2027",
+    "deadline": "2027-04-02",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/international-poster-call-bicebe-2027",
+    "url": "https://www.posterterritory.com/international-poster-call-bicebe-2027"
+  },
+  {
     "title": "USIPB 2027 United States International Poster Biennial",
     "titleZh": "USIPB 2027 美國國際海報雙年展",
     "deadline": "2027-02-28",
@@ -34,7 +45,7 @@
   },
   {
     "title": "Habitat and Sustainability Poster Call",
-    "titleZh": "棲地與永續發展海報徵集",
+    "titleZh": "棲息地與永續發展海報徵集活動",
     "deadline": "2027-01-20",
     "resultDate": "",
     "participating": false,
@@ -45,7 +56,7 @@
   },
   {
     "title": "The Super South Poster Design Competition",
-    "titleZh": "超級南方海報設計競賽",
+    "titleZh": "超級南方海報設計比賽",
     "deadline": "2027-01-15",
     "resultDate": "",
     "participating": false,
@@ -77,8 +88,19 @@
     "url": "https://www.posterterritory.com/poster-contest-animayo-2027"
   },
   {
+    "title": "12th World Biennial of Student Posters",
+    "titleZh": "第 12 屆世界學生海報雙年展",
+    "deadline": "2026-12-20",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/12th-world-biennial-of-student-posters",
+    "url": "https://www.posterterritory.com/12th-world-biennial-of-student-posters"
+  },
+  {
     "title": "2026 Lancang-Mekong Cooperation International Art and Design Competition / 7th edition",
-    "titleZh": "2026 年瀾滄江-湄公河合作國際藝術與設計大賽／第 7 屆",
+    "titleZh": "2026 年瀾滄江-湄公河合作國際藝術與設計競賽／第 7 屆",
     "deadline": "2026-11-30",
     "resultDate": "",
     "participating": false,
@@ -99,6 +121,50 @@
     "url": "https://www.posterterritory.com/plaktivat-19"
   },
   {
+    "title": "10 Degrees Cooler 2.0",
+    "titleZh": "10 Degrees Cooler 2.0 涼感科技",
+    "deadline": "2026-11-25",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "https://forms.gle/U2V3Jqf8y1cwH6pA7",
+    "sourceUrl": "https://www.posterterritory.com/10-degrees-cooler-2-0",
+    "url": "https://www.posterterritory.com/10-degrees-cooler-2-0"
+  },
+  {
+    "title": "Post/All: A Stamp Design Exhibition",
+    "titleZh": "郵票/全：郵票設計展",
+    "deadline": "2026-11-20",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/post-all-a-stamp-design-exhibition",
+    "url": "https://www.posterterritory.com/post-all-a-stamp-design-exhibition"
+  },
+  {
+    "title": "New Poster Recipe for November",
+    "titleZh": "11 月新海報範本",
+    "deadline": "2026-11-19*",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/new-poster-recipe-for-november",
+    "url": "https://www.posterterritory.com/new-poster-recipe-for-november"
+  },
+  {
+    "title": "4th B.I. International Poster Art Biennale",
+    "titleZh": "第 4 屆 B.I. 國際海報藝術雙年展",
+    "deadline": "2026-11-13*",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/4th-b-i-international-poster-art-biennale",
+    "url": "https://www.posterterritory.com/4th-b-i-international-poster-art-biennale"
+  },
+  {
     "title": "7th Bolu International Poster Design Competition",
     "titleZh": "第 7 屆博盧國際海報設計競賽",
     "deadline": "2026-11-01",
@@ -110,19 +176,8 @@
     "url": "https://www.posterterritory.com/7th-bolu-international-poster-design-competition"
   },
   {
-    "title": "10 Degrees Cooler 2.0",
-    "titleZh": "10 Degrees Cooler 2.0（降溫 10 度 2.0 版）",
-    "deadline": "2026-11-01",
-    "resultDate": "",
-    "participating": false,
-    "result": "pending",
-    "officialUrl": "https://forms.gle/U2V3Jqf8y1cwH6pA7",
-    "sourceUrl": "https://www.posterterritory.com/10-degrees-cooler-2-0",
-    "url": "https://www.posterterritory.com/10-degrees-cooler-2-0"
-  },
-  {
     "title": "October Edition! Babak Safari: A Poster Recipe for Making Rare Diseases* Visible.",
-    "titleZh": "10 月號！Babak Safari：讓罕見疾病*被看見的海報製作方法。",
+    "titleZh": "10 月號！Babak Safari：讓罕見疾病*變得顯而易見的海報配方。",
     "deadline": "2026-10-21*",
     "resultDate": "",
     "participating": false,
@@ -133,7 +188,7 @@
   },
   {
     "title": "Posko Visual 2026",
-    "titleZh": "2026 年 Posko 視覺設計",
+    "titleZh": "Posko Visual 2026",
     "deadline": "2026-10-08",
     "resultDate": "",
     "participating": false,
@@ -155,7 +210,7 @@
   },
   {
     "title": "ReImagine Poster Exhibition",
-    "titleZh": "「重塑想像」海報展",
+    "titleZh": "ReImagine 海報展",
     "deadline": "2026-10-02*",
     "resultDate": "",
     "participating": false,
@@ -177,7 +232,7 @@
   },
   {
     "title": "Hehu International Poster Exhibition",
-    "titleZh": "合和國際海報展",
+    "titleZh": "合歡國際海報展",
     "deadline": "2026-09-23",
     "resultDate": "",
     "participating": false,
@@ -287,7 +342,7 @@
   },
   {
     "title": "“BULLSEYE” International Jurized Traditional Turkish Archery Art Exhibition",
-    "titleZh": "「BULLSEYE」國際評審傳統土耳其射箭藝術展",
+    "titleZh": "「BULLSEYE」國際裁判傳統土耳其射箭藝術展",
     "deadline": "2026-08-10",
     "resultDate": "",
     "participating": false,
@@ -320,7 +375,7 @@
   },
   {
     "title": "Poster for___. International Poster Competition – 5th Edition",
-    "titleZh": "__海報。國際海報競賽 – 第 5 屆",
+    "titleZh": "___海報。國際海報競賽 – 第 5 屆",
     "deadline": "2026-07-31",
     "resultDate": "",
     "participating": false,
@@ -353,7 +408,7 @@
   },
   {
     "title": "22nd “Jazz in the Ruins”",
-    "titleZh": "第 22 屆「廢墟爵士樂」",
+    "titleZh": "第 22 屆「廢墟爵士音樂節」",
     "deadline": "2026-07-17",
     "resultDate": "",
     "participating": false,
@@ -452,7 +507,7 @@
   },
   {
     "title": "International Open Call: Poster Artists Worldwide",
-    "titleZh": "國際徵件：全球海報藝術家",
+    "titleZh": "國際公開徵集：全球海報藝術家",
     "deadline": "2026-05-24",
     "resultDate": "",
     "participating": false,
@@ -661,7 +716,7 @@
   },
   {
     "title": "International Bandırma Bird Paradise Poster Festival 2026",
-    "titleZh": "2026 年國際班迪爾馬鳥類天堂海報節",
+    "titleZh": "2026 年國際班德爾馬鳥類天堂海報節",
     "deadline": "2026-03-22",
     "resultDate": "",
     "participating": false,
