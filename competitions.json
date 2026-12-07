@@ -110,6 +110,17 @@
     "url": "https://www.posterterritory.com/2026-lancang-mekong-cooperation-international-art-and-design-competition-7th-edition"
   },
   {
+    "title": "10 Degrees Cooler 2.0",
+    "titleZh": "10 Degrees Cooler 2.0（降溫 10 度 2.0 版）",
+    "deadline": "2026-11-30",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "https://forms.gle/U2V3Jqf8y1cwH6pA7",
+    "sourceUrl": "https://www.posterterritory.com/10-degrees-cooler-2-0",
+    "url": "https://www.posterterritory.com/10-degrees-cooler-2-0"
+  },
+  {
     "title": "Plaktivat #19",
     "titleZh": "Plaktivat #19",
     "deadline": "2026-11-27",
@@ -119,17 +130,6 @@
     "officialUrl": "",
     "sourceUrl": "https://www.posterterritory.com/plaktivat-19",
     "url": "https://www.posterterritory.com/plaktivat-19"
-  },
-  {
-    "title": "10 Degrees Cooler 2.0",
-    "titleZh": "10 Degrees Cooler 2.0 涼感科技",
-    "deadline": "2026-11-25",
-    "resultDate": "",
-    "participating": false,
-    "result": "pending",
-    "officialUrl": "https://forms.gle/U2V3Jqf8y1cwH6pA7",
-    "sourceUrl": "https://www.posterterritory.com/10-degrees-cooler-2-0",
-    "url": "https://www.posterterritory.com/10-degrees-cooler-2-0"
   },
   {
     "title": "Post/All: A Stamp Design Exhibition",
@@ -143,8 +143,19 @@
     "url": "https://www.posterterritory.com/post-all-a-stamp-design-exhibition"
   },
   {
+    "title": "Post/All: A Stamp Design Exhibition",
+    "titleZh": "郵票／眾：郵票設計展",
+    "deadline": "2026-11-20",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/post-all-a-stamp-design-exhibition-2",
+    "url": "https://www.posterterritory.com/post-all-a-stamp-design-exhibition-2"
+  },
+  {
     "title": "New Poster Recipe for November",
-    "titleZh": "11 月新海報範本",
+    "titleZh": "11 月全新海報範本",
     "deadline": "2026-11-19*",
     "resultDate": "",
     "participating": false,
@@ -177,7 +188,7 @@
   },
   {
     "title": "October Edition! Babak Safari: A Poster Recipe for Making Rare Diseases* Visible.",
-    "titleZh": "10 月號！Babak Safari：讓罕見疾病*變得顯而易見的海報配方。",
+    "titleZh": "10 月號！Babak Safari：讓罕見疾病*被看見的海報秘訣。",
     "deadline": "2026-10-21*",
     "resultDate": "",
     "participating": false,
@@ -188,7 +199,7 @@
   },
   {
     "title": "Posko Visual 2026",
-    "titleZh": "Posko Visual 2026",
+    "titleZh": "Posko 2026 年視覺設計",
     "deadline": "2026-10-08",
     "resultDate": "",
     "participating": false,
@@ -232,7 +243,7 @@
   },
   {
     "title": "Hehu International Poster Exhibition",
-    "titleZh": "合歡國際海報展",
+    "titleZh": "合和國際海報展",
     "deadline": "2026-09-23",
     "resultDate": "",
     "participating": false,
@@ -331,7 +342,7 @@
   },
   {
     "title": "Posters4Peace. Open call",
-    "titleZh": "Posters4Peace。公開徵集",
+    "titleZh": "Posters4Peace。公開徵件",
     "deadline": "2026-08-13*",
     "resultDate": "",
     "participating": false,
@@ -342,7 +353,7 @@
   },
   {
     "title": "“BULLSEYE” International Jurized Traditional Turkish Archery Art Exhibition",
-    "titleZh": "「BULLSEYE」國際裁判傳統土耳其射箭藝術展",
+    "titleZh": "「BULLSEYE」國際評審傳統土耳其射箭藝術展",
     "deadline": "2026-08-10",
     "resultDate": "",
     "participating": false,
@@ -386,7 +397,7 @@
   },
   {
     "title": "International Poster Festival PLAKATFEST Mikołów 2026",
-    "titleZh": "2026 年米科烏夫國際海報節 (PLAKATFEST Mikołów)",
+    "titleZh": "2026 年 PLAKATFEST 國際海報節（波蘭米科烏夫）",
     "deadline": "2026-07-23*",
     "resultDate": "",
     "participating": false,
@@ -408,7 +419,7 @@
   },
   {
     "title": "22nd “Jazz in the Ruins”",
-    "titleZh": "第 22 屆「廢墟爵士音樂節」",
+    "titleZh": "第 22 屆「廢墟爵士樂」",
     "deadline": "2026-07-17",
     "resultDate": "",
     "participating": false,
@@ -507,7 +518,7 @@
   },
   {
     "title": "International Open Call: Poster Artists Worldwide",
-    "titleZh": "國際公開徵集：全球海報藝術家",
+    "titleZh": "國際徵件：全球海報藝術家",
     "deadline": "2026-05-24",
     "resultDate": "",
     "participating": false,
