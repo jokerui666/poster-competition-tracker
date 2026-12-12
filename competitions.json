@@ -88,6 +88,17 @@
     "url": "https://www.posterterritory.com/poster-contest-animayo-2027"
   },
   {
+    "title": "Panama Poster Biennial 2027",
+    "titleZh": "2027 年巴拿馬海報雙年展",
+    "deadline": "2026-12-31",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/panama-poster-biennial-2027",
+    "url": "https://www.posterterritory.com/panama-poster-biennial-2027"
+  },
+  {
     "title": "12th World Biennial of Student Posters",
     "titleZh": "第 12 屆世界學生海報雙年展",
     "deadline": "2026-12-20",
@@ -97,6 +108,28 @@
     "officialUrl": "",
     "sourceUrl": "https://www.posterterritory.com/12th-world-biennial-of-student-posters",
     "url": "https://www.posterterritory.com/12th-world-biennial-of-student-posters"
+  },
+  {
+    "title": "World Illustration Awards 2027",
+    "titleZh": "2027 年世界插畫獎",
+    "deadline": "2026-12-08",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/world-illustration-awards-2027",
+    "url": "https://www.posterterritory.com/world-illustration-awards-2027"
+  },
+  {
+    "title": "Poster for___. International Poster Competition – 6th Edition",
+    "titleZh": "___海報。國際海報競賽 – 第 6 屆",
+    "deadline": "2026-12-01",
+    "resultDate": "",
+    "participating": false,
+    "result": "pending",
+    "officialUrl": "",
+    "sourceUrl": "https://www.posterterritory.com/poster-for___-international-poster-competition-6th-edition",
+    "url": "https://www.posterterritory.com/poster-for___-international-poster-competition-6th-edition"
   },
   {
     "title": "2026 Lancang-Mekong Cooperation International Art and Design Competition / 7th edition",
@@ -144,7 +177,7 @@
   },
   {
     "title": "Post/All: A Stamp Design Exhibition",
-    "titleZh": "郵票／眾：郵票設計展",
+    "titleZh": "郵票／所有：郵票設計展",
     "deadline": "2026-11-20",
     "resultDate": "",
     "participating": false,
@@ -155,7 +188,7 @@
   },
   {
     "title": "New Poster Recipe for November",
-    "titleZh": "11 月全新海報範本",
+    "titleZh": "11 月新海報範本",
     "deadline": "2026-11-19*",
     "resultDate": "",
     "participating": false,
@@ -188,7 +221,7 @@
   },
   {
     "title": "October Edition! Babak Safari: A Poster Recipe for Making Rare Diseases* Visible.",
-    "titleZh": "10 月號！Babak Safari：讓罕見疾病*被看見的海報秘訣。",
+    "titleZh": "10 月號！Babak Safari：讓罕見疾病*被看見的海報製作方法。",
     "deadline": "2026-10-21*",
     "resultDate": "",
     "participating": false,
@@ -386,7 +419,7 @@
   },
   {
     "title": "Poster for___. International Poster Competition – 5th Edition",
-    "titleZh": "___海報。國際海報競賽 – 第 5 屆",
+    "titleZh": "__海報。國際海報競賽 – 第 5 屆",
     "deadline": "2026-07-31",
     "resultDate": "",
     "participating": false,
@@ -397,7 +430,7 @@
   },
   {
     "title": "International Poster Festival PLAKATFEST Mikołów 2026",
-    "titleZh": "2026 年 PLAKATFEST 國際海報節（波蘭米科烏夫）",
+    "titleZh": "2026 年 PLAKATFEST 國際海報節（波蘭米科武夫）",
     "deadline": "2026-07-23*",
     "resultDate": "",
     "participating": false,
@@ -518,7 +551,7 @@
   },
   {
     "title": "International Open Call: Poster Artists Worldwide",
-    "titleZh": "國際徵件：全球海報藝術家",
+    "titleZh": "國際公開徵集：全球海報藝術家",
     "deadline": "2026-05-24",
     "resultDate": "",
     "participating": false,
@@ -639,7 +672,7 @@
   },
   {
     "title": "WHAT UNITES US 7 Open Call",
-    "titleZh": "「讓我們團結在一起」第 7 屆公開徵件",
+    "titleZh": "「讓我們團結在一起」7 項公開徵選",
     "deadline": "2026-04-20",
     "resultDate": "",
     "participating": false,
